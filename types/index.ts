@@ -52,4 +52,6 @@ export type Review = {
   quote: string;
   name: string;
   trip: string;
+  // Reviewer's own photo, shared with their consent. Initials show until one is supplied.
+  photo?: ImageAsset;
 };

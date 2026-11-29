@@ -157,3 +157,16 @@ export const tripImages: Record<string, { hero: ImageAsset; gallery: ImageAsset[
     ],
   },
 };
+
+// Stand-in stock portraits for the placeholder reviews; replace with each reviewer's own photo, shared with consent.
+// Empty alt because the reviewer's name sits right beside the photo.
+const portrait = (id: string): ImageAsset => ({
+  src: `https://images.unsplash.com/${id}?auto=format&fit=crop&crop=faces&w=240&h=240&q=80`,
+  alt: "",
+});
+
+export const reviewerPhotos = {
+  aarav: portrait("photo-1598966739654-5e9a252d8c32"),
+  meera: portrait("photo-1651166382557-9b37c56c61ae"),
+  rohan: portrait("photo-1626189399554-1a2153cd0b20"),
+};
