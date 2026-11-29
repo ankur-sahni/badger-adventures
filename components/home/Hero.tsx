@@ -19,7 +19,7 @@ export function Hero() {
           Treks and expeditions from Manali
         </p>
         <h1 className="mt-4 max-w-2xl font-display text-4xl leading-[1.08] font-light text-balance sm:text-5xl">
-          <SplitWords text="Himalayan treks, planned properly" delay={250} />
+          <SplitWords text="Himalayan Treks, Planned Properly" delay={250} />
         </h1>
         <p className="rise mt-4 max-w-lg leading-relaxed text-snow/85 sm:text-lg" style={riseDelay(600)}>
           Small groups, clear plans and local guides, from your first trek to your first summit.

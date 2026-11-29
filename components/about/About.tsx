@@ -21,7 +21,7 @@ export function About() {
           </div>
         </Reveal>
         <div className="lg:w-1/2">
-          <SectionHeading id="about-title" eyebrow="About us" title="Our home is Manali" />
+          <SectionHeading id="about-title" eyebrow="Our base" title="Our home is Manali" />
           <div className="mt-5 flex max-w-lg flex-col gap-4 leading-relaxed text-slate">
             <Reveal delay={100}>
               <p>

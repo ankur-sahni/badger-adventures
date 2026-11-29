@@ -30,6 +30,7 @@ export const site = {
 
 export const navLinks = [
   { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
   { label: "Treks", href: "/treks" },
   { label: "Expeditions", href: "/expeditions" },
   { label: "Gallery", href: "/gallery" },
