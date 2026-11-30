@@ -29,10 +29,10 @@ export function TripPage({ trip }: { trip: Trip }) {
     { label: "Duration", value: formatDuration(trip.durationDays) },
     { label: "Max altitude", value: altitude },
     { label: "Difficulty", value: trip.difficulty },
-    { label: "Start and end", value: trip.route },
     { label: "Region", value: trip.region },
-    { label: "Price", value: <PriceTag price={trip.pricePerPersonINR} className="justify-end" /> },
+    { label: "Start and end", value: trip.route },
     { label: "Led by", value: "Certified guides" },
+    { label: "Price", value: <PriceTag price={trip.pricePerPersonINR} className="sm:justify-end" /> },
   ];
 
   return (
@@ -89,11 +89,15 @@ export function TripPage({ trip }: { trip: Trip }) {
             </Reveal>
           </div>
           <Reveal delay={160} className="lg:w-5/12">
-            <dl className="rounded-[var(--radius-card)] bg-ice/25 p-6">
+            {/* Two-up tiles on phones, so labels and values each get a full line instead of squeezing side by side. */}
+            <dl className="grid grid-cols-2 gap-x-5 rounded-[var(--radius-card)] bg-ice/25 p-6 sm:block">
               {glance.map((item) => (
-                <div key={item.label} className="flex justify-between gap-6 border-b border-ice py-2.5 last:border-b-0">
+                <div
+                  key={item.label}
+                  className="flex flex-col gap-1 border-b border-ice py-3 last:col-span-2 last:border-b-0 sm:flex-row sm:justify-between sm:gap-6 sm:py-2.5"
+                >
                   <dt className="eyebrow pt-0.5 text-slate">{item.label}</dt>
-                  <dd className="text-right text-[15px] font-medium">{item.value}</dd>
+                  <dd className="text-copy font-medium sm:text-right">{item.value}</dd>
                 </div>
               ))}
             </dl>
@@ -127,7 +131,7 @@ export function TripPage({ trip }: { trip: Trip }) {
                 content: (
                   <div className="max-w-2xl sm:pl-24">
                     {day.facts && <p className="text-sm font-medium text-slate">{day.facts.join(" · ")}</p>}
-                    <p className="mt-2 text-[15px] leading-relaxed text-slate">{day.description}</p>
+                    <p className="mt-2 text-copy leading-relaxed text-slate">{day.description}</p>
                   </div>
                 ),
               }))}
@@ -142,7 +146,7 @@ export function TripPage({ trip }: { trip: Trip }) {
           <div className="mt-8 flex flex-col gap-8 md:flex-row md:gap-14">
             <Reveal delay={80} className="md:w-1/2">
               <h3 className="font-display text-2xl">Included</h3>
-              <ul className="mt-3 flex list-disc flex-col gap-2 pl-5 text-[15px] leading-relaxed text-slate marker:text-slate">
+              <ul className="mt-3 flex list-disc flex-col gap-2 pl-5 text-copy leading-relaxed text-slate marker:text-slate">
                 {trip.inclusions.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
@@ -150,7 +154,7 @@ export function TripPage({ trip }: { trip: Trip }) {
             </Reveal>
             <Reveal delay={160} className="md:w-1/2">
               <h3 className="font-display text-2xl">Not included</h3>
-              <ul className="mt-3 flex list-disc flex-col gap-2 pl-5 text-[15px] leading-relaxed text-slate marker:text-slate">
+              <ul className="mt-3 flex list-disc flex-col gap-2 pl-5 text-copy leading-relaxed text-slate marker:text-slate">
                 {trip.exclusions.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
@@ -161,7 +165,7 @@ export function TripPage({ trip }: { trip: Trip }) {
             {trip.notes && (
               <Reveal className="rounded-[var(--radius-card)] bg-ice/25 p-6 lg:w-1/2">
                 <h3 className="eyebrow text-slate">Good to know</h3>
-                <ul className="mt-3 flex flex-col gap-2 text-[15px] leading-relaxed text-slate">
+                <ul className="mt-3 flex flex-col gap-2 text-copy leading-relaxed text-slate">
                   {trip.notes.map((note) => (
                     <li key={note}>{note}</li>
                   ))}
@@ -186,7 +190,7 @@ export function TripPage({ trip }: { trip: Trip }) {
             ].map((block, index) => (
               <Reveal key={block.title} delay={index * 90} className="border-t border-slate pt-5 md:w-1/3">
                 <h3 className="font-display text-xl">{block.title}</h3>
-                <p className="mt-2 text-[15px] leading-relaxed text-ice">{block.text}</p>
+                <p className="mt-2 text-copy leading-relaxed text-ice">{block.text}</p>
               </Reveal>
             ))}
           </div>
@@ -196,9 +200,10 @@ export function TripPage({ trip }: { trip: Trip }) {
       <section aria-labelledby="gallery-title" className="section-y">
         <div className="container-page">
           <SectionHeading id="gallery-title" eyebrow="Gallery" title="On the trail" />
-          <ul className="mt-8 flex flex-col gap-5 sm:flex-row">
+          {/* On phones the first photo leads full width with the other two paired beneath it. */}
+          <ul className="mt-8 grid grid-cols-2 gap-3 sm:flex sm:gap-5">
             {trip.galleryImages.map((image, index) => (
-              <li key={image.src} className="sm:w-1/3">
+              <li key={image.src} className="first:col-span-2 sm:w-1/3">
                 <Reveal variant="image" delay={index * 120}>
                   <div className="relative aspect-[4/3] overflow-hidden rounded-[var(--radius-card)] shadow-[var(--shadow-card)]">
                     <Image

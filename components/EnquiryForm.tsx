@@ -17,7 +17,7 @@ type EnquiryFormProps = {
 };
 
 const fieldClass =
-  "mt-1.5 block min-h-11 w-full rounded-xl border border-slate bg-navy/40 px-4 py-2.5 text-[15px] text-snow placeholder:text-ice/60 transition-colors duration-300 focus:border-ice focus:outline-none aria-[invalid=true]:border-2 aria-[invalid=true]:border-snow";
+  "mt-1.5 block min-h-11 w-full rounded-xl border border-slate bg-navy/40 px-4 py-2.5 text-copy text-snow placeholder:text-ice/60 transition-colors duration-300 focus:border-ice focus:outline-none aria-[invalid=true]:border-2 aria-[invalid=true]:border-snow";
 const labelClass = "eyebrow text-ice";
 
 export function EnquiryForm({ tripOptions, defaultTrip = "" }: EnquiryFormProps) {

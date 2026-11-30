@@ -35,7 +35,7 @@ export function Founders() {
                 <Reveal delay={index * 80} className="border-t border-slate/40 pt-3">
                   <h3 className="font-display text-2xl leading-snug">{founder.name}</h3>
                   <p className="eyebrow mt-1 text-slate">{founder.role}</p>
-                  <p className="mt-1.5 text-[15px] leading-relaxed text-slate">{founder.summary}</p>
+                  <p className="mt-1.5 text-copy leading-relaxed text-slate">{founder.summary}</p>
                 </Reveal>
               </li>
             ))}

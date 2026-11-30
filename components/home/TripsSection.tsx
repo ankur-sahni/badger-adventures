@@ -33,7 +33,7 @@ export function TripsSection({ category, eyebrow, title, subtitle, className = "
             </Reveal>
           ))}
         </TripSlider>
-        <Link href={path} className={`${outlineButtonClass} mt-2`}>
+        <Link href={path} className={outlineButtonClass}>
           View all {plural}
         </Link>
       </div>

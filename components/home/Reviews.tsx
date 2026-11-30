@@ -38,9 +38,10 @@ export function Reviews() {
     <section aria-labelledby="reviews-title" className="section-y bg-ice/25">
       <div className="container-page">
         <SectionHeading id="reviews-title" eyebrow="Reviews" title="From the trail" />
-        <ul className="mt-8 flex flex-col gap-5 lg:flex-row">
+        {/* Swipeable row on phones so three long quotes don't stack into a tall column. */}
+        <ul className="-mx-5 mt-8 flex snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 pt-1 pb-6 [scrollbar-width:none] sm:-mx-8 sm:scroll-px-8 sm:px-8 lg:mx-0 lg:gap-5 lg:overflow-visible lg:px-0 lg:pb-0 [&::-webkit-scrollbar]:hidden">
           {reviews.map((review, index) => (
-            <li key={review.name} className="lg:w-1/3">
+            <li key={review.name} className="w-[86%] shrink-0 snap-start sm:w-[60%] lg:w-1/3 lg:shrink">
               <Reveal delay={index * 90} className="h-full">
                 <figure className="flex h-full flex-col justify-between gap-6 rounded-[var(--radius-card)] bg-snow p-6 shadow-[var(--shadow-card)]">
                   <blockquote className="font-display text-xl leading-snug font-light">

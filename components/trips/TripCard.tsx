@@ -50,7 +50,7 @@ export function TripCard({ trip, headingLevel: Heading = "h3", preloadImage = fa
           <MapPinIcon className="size-4 shrink-0" />
           <span>{trip.route}</span>
         </p>
-        <p className="mt-auto pt-2 text-[15px]">
+        <p className="mt-auto pt-2 text-copy">
           <PriceTag price={trip.pricePerPersonINR} />
         </p>
       </div>

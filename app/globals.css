@@ -16,6 +16,27 @@
   --shadow-card-hover: 0 22px 44px -18px rgb(11 31 51 / 0.34);
   --ease-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --text-copy: 0.9375rem;
+  --text-copy--line-height: 1.6;
+  --text-button: 0.8125rem;
+  --text-button--line-height: 1.25;
+}
+
+/* Phones read at arm's length, so text steps up one notch; 16px+ form text also stops iOS zooming in on focus. */
+@media (width < 40rem) {
+  :root {
+    --text-sm: 0.9375rem;
+    --text-copy: 1rem;
+    --text-button: 0.875rem;
+    --text-2xl: 1.625rem;
+    --text-3xl: 2.125rem;
+    --text-4xl: 2.5rem;
+  }
+
+  body {
+    font-size: 1.0625rem;
+  }
 }
 
 @theme inline {
@@ -42,6 +63,11 @@
   font-weight: 500;
   letter-spacing: 0.24em;
   text-transform: uppercase;
+  text-wrap: balance;
+  @media (width < 40rem) {
+    font-size: 0.8125rem;
+    letter-spacing: 0.2em;
+  }
 }
 
 @utility section-y {

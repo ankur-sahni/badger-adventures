@@ -4,7 +4,7 @@ export function CancellationPolicy() {
   return (
     <div id="cancellation" className="scroll-mt-20 rounded-[var(--radius-card)] bg-snow p-6 shadow-[var(--shadow-card)]">
       <h3 className="font-display text-2xl">Cancellation policy</h3>
-      <table className="mt-4 w-full text-left text-[15px]">
+      <table className="mt-4 w-full text-left text-copy">
         <thead>
           <tr className="border-b border-ice">
             <th scope="col" className="eyebrow pb-2.5 font-medium text-slate">

@@ -50,7 +50,8 @@ export function TripSlider({ label, header, children }: TripSliderProps) {
     <div>
       <div className="mb-5 flex items-end justify-between gap-6">
         {header}
-        <div className="flex shrink-0 gap-2">
+        {/* Phones swipe the row, so the arrows only appear from tablet width up. */}
+        <div className="hidden shrink-0 gap-2 sm:flex">
         <button
           type="button"
           className={arrowClass}
@@ -74,7 +75,7 @@ export function TripSlider({ label, header, children }: TripSliderProps) {
       <ul
         ref={trackRef}
         aria-label={label}
-        className="-mx-5 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-px-5 px-5 pb-5[scrollbar-width:none] sm:-mx-8 sm:scroll-px-8 sm:px-8 lg:mx-0 lg:scroll-px-0 lg:px-0 [&::-webkit-scrollbar]:hidden"
+        className="-mx-5 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-px-5 px-5 pt-1 pb-6 [scrollbar-width:none] sm:-mx-8 sm:scroll-px-8 sm:px-8 lg:mx-0 lg:scroll-px-0 lg:px-0 [&::-webkit-scrollbar]:hidden"
       >
         {children.map((child, index) => (
           <li

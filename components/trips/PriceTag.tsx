@@ -10,7 +10,8 @@ export function PriceTag({ price, tone = "light", className = "" }: PriceTagProp
   const saving = displayedSaving(price);
   const muted = tone === "dark" ? "text-snow/75" : "text-slate";
   return (
-    <span className={`inline-flex flex-wrap items-baseline gap-x-2 ${className}`}>
+    // Relative so the screen-reader labels stay inside the card instead of escaping the trip carousel and widening the page.
+    <span className={`relative inline-flex flex-wrap items-baseline gap-x-2 ${className}`}>
       <s className={`${muted} decoration-1`}>
         <span className="sr-only">Was </span>
         {formatPrice(price + saving)}
