@@ -37,7 +37,7 @@ export function Navbar() {
     document.body.style.overflow = "hidden";
     menuRef.current?.querySelector<HTMLElement>("a")?.focus();
 
-    const desktop = window.matchMedia("(min-width: 1024px)");
+    const desktop = window.matchMedia("(min-width: 1280px)");
     const closeOnDesktop = () => desktop.matches && setOpen(false);
     desktop.addEventListener("change", closeOnDesktop);
     return () => {
@@ -94,7 +94,7 @@ export function Navbar() {
         >
           <Wordmark onClick={close} />
 
-          <ul className="hidden items-center gap-8 lg:flex">
+          <ul className="hidden items-center gap-8 xl:flex">
             {navLinks.map((link) => {
               const active = isActive(pathname, link.href);
               return (
@@ -102,7 +102,7 @@ export function Navbar() {
                   <Link
                     href={link.href}
                     aria-current={active ? "page" : undefined}
-                    className={`eyebrow relative inline-flex min-h-11 items-center transition-colors duration-300 hover:text-ice after:absolute after:inset-x-0 after:bottom-2 after:h-px after:origin-left after:bg-ice after:transition-transform after:duration-300 ${
+                    className={`eyebrow relative inline-flex min-h-11 items-center whitespace-nowrap transition-colors duration-300 hover:text-ice after:absolute after:inset-x-0 after:bottom-2 after:h-px after:origin-left after:bg-ice after:transition-transform after:duration-300 ${
                       active ? "text-ice after:scale-x-100" : "after:scale-x-0 hover:after:scale-x-100"
                     }`}
                   >
@@ -116,7 +116,7 @@ export function Navbar() {
           <button
             ref={toggleRef}
             type="button"
-            className="-mr-2 inline-flex size-11 items-center justify-center rounded-full lg:hidden"
+            className="-mr-2 inline-flex size-11 items-center justify-center rounded-full xl:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
@@ -132,7 +132,7 @@ export function Navbar() {
         ref={menuRef}
         inert={!open}
         // Visibility only transitions on close; on open it must flip at once so the first link can take focus.
-        className={`fixed inset-0 z-40 flex flex-col bg-navy pt-20 text-snow duration-300 ease-[var(--ease-soft)] lg:hidden ${
+        className={`fixed inset-0 z-40 flex flex-col bg-navy pt-20 text-snow duration-300 ease-[var(--ease-soft)] xl:hidden ${
           open ? "visible opacity-100 transition-opacity" : "invisible opacity-0 transition-[opacity,visibility]"
         }`}
       >

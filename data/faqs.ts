@@ -24,6 +24,6 @@ export const homeFaqs: Faq[] = [
   },
   {
     q: "How do booking and cancellation work?",
-    a: "Send an enquiry or message us on WhatsApp to check dates. We confirm your place once the booking amount is received, and we share our cancellation terms in writing with your quote.",
+    a: "Send an enquiry or message us on WhatsApp to check dates. We confirm your place once the booking amount is received. If you cancel more than 60 days before departure we deduct 5%, rising to 10% at 30 to 60 days and 50% at 10 to 30 days, with no refund in the last 10 days. The full policy is on every trip page.",
   },
 ];

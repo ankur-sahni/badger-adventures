@@ -19,7 +19,7 @@ export type Faq = {
   a: string;
 };
 
-export type TripCategory = "trek" | "expedition";
+export type TripCategory = "day-hike" | "trek" | "expedition";
 
 export type Trip = {
   slug: string;

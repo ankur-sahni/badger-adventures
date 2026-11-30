@@ -6,6 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const url = (path: string) => new URL(path, site.url).toString();
   return [
     { url: url("/"), changeFrequency: "monthly", priority: 1 },
+    { url: url("/day-hikes"), changeFrequency: "monthly", priority: 0.9 },
     { url: url("/treks"), changeFrequency: "monthly", priority: 0.9 },
     { url: url("/expeditions"), changeFrequency: "monthly", priority: 0.9 },
     ...allTrips.map((trip) => ({

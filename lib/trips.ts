@@ -1,17 +1,23 @@
+import { dayHikes } from "@/data/day-hikes";
 import { treks } from "@/data/treks";
 import { expeditions } from "@/data/expeditions";
 import type { Trip, TripCategory } from "@/types";
 import { CUSTOM_TRIP } from "./enquiry";
 
+export const tripCategories = {
+  "day-hike": { path: "/day-hikes", singular: "day hike", plural: "day hikes", list: dayHikes },
+  trek: { path: "/treks", singular: "trek", plural: "treks", list: treks },
+  expedition: { path: "/expeditions", singular: "expedition", plural: "expeditions", list: expeditions },
+} satisfies Record<TripCategory, { path: string; singular: string; plural: string; list: Trip[] }>;
+
 const byOrder = (a: Trip, b: Trip) => a.order - b.order;
 
-export const allTrips: Trip[] = [...treks.toSorted(byOrder), ...expeditions.toSorted(byOrder)];
+export const allTrips: Trip[] = Object.values(tripCategories).flatMap(({ list }) => list.toSorted(byOrder));
 
 export const enquiryTripOptions = [...allTrips.map((trip) => trip.name), CUSTOM_TRIP];
 
 export function getTrips(category: TripCategory, { featuredOnly = false } = {}) {
-  const list = category === "trek" ? treks : expeditions;
-  return list.filter((trip) => !featuredOnly || trip.featured).toSorted(byOrder);
+  return tripCategories[category].list.filter((trip) => !featuredOnly || trip.featured).toSorted(byOrder);
 }
 
 export function getTrip(category: TripCategory, slug: string) {
@@ -19,7 +25,7 @@ export function getTrip(category: TripCategory, slug: string) {
 }
 
 export function tripHref(trip: Pick<Trip, "category" | "slug">) {
-  return `/${trip.category === "trek" ? "treks" : "expeditions"}/${trip.slug}`;
+  return `${tripCategories[trip.category].path}/${trip.slug}`;
 }
 
 // Shared by the trip card photo and the trip page header so the browser morphs one into the other.

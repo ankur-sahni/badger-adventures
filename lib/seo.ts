@@ -42,7 +42,7 @@ export function tripMetadata(trip: Trip): Metadata {
   const isDayHike = trip.durationDays === 1;
   const days = `${trip.durationDays} days`;
   const altitude =
-    trip.category === "trek"
+    trip.category !== "expedition"
       ? `${trip.maxAltitudeFt.toLocaleString("en-IN")} ft`
       : `${trip.maxAltitudeM.toLocaleString("en-IN")} m`;
   return pageMetadata({
@@ -123,7 +123,7 @@ export function touristTripSchema(trip: Trip) {
     description: trip.shortDescription,
     url,
     image: [trip.heroImage.src, ...trip.galleryImages.map((image) => image.src)],
-    touristType: trip.category === "trek" ? "Trekking" : "Mountaineering",
+    touristType: { "day-hike": "Hiking", trek: "Trekking", expedition: "Mountaineering" }[trip.category],
     itinerary: {
       "@type": "ItemList",
       numberOfItems: trip.itinerary.length,

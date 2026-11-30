@@ -23,17 +23,23 @@ export default function HomePage() {
       <JsonLd data={faqPageSchema(homeFaqs)} />
       <Hero />
       <TripsSection
+        category="day-hike"
+        eyebrow="Day hikes"
+        title="A day in the mountains"
+        subtitle="Guided walks above Manali, back in town by evening."
+      />
+      <TripsSection
         category="trek"
         eyebrow="Treks"
         title="Start your journey"
         subtitle="From a first weekend trek to high passes, listed easiest first."
+        className="bg-ice/25"
       />
       <TripsSection
         category="expedition"
         eyebrow="Expeditions"
         title="The step up to the summit"
         subtitle="Guided climbs for trekkers ready for their first big peak."
-        className="bg-ice/25"
       />
       <WhyChooseUs />
       <FaqSection />

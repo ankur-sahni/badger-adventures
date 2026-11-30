@@ -3,6 +3,14 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
+  // Day hikes used to live under /treks; keep old links and search results working.
+  async redirects() {
+    return ["kanyal-dhungri-trail", "lama-dugh-day-hike"].map((slug) => ({
+      source: `/treks/${slug}`,
+      destination: `/day-hikes/${slug}`,
+      permanent: true,
+    }));
+  },
   images: {
     remotePatterns: [
       { protocol: "https", hostname: "images.unsplash.com", pathname: "/**" },

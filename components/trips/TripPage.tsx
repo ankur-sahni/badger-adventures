@@ -15,10 +15,12 @@ import {
   formatFeet,
   formatMetres,
   itineraryLabel,
+  tripCategories,
   tripPhotoTransitionName,
 } from "@/lib/trips";
 import { faqPageSchema, touristTripSchema } from "@/lib/seo";
 import { EnquiryTrustLine } from "@/components/EnquiryTrustLine";
+import { CancellationPolicy } from "./CancellationPolicy";
 import { PriceTag } from "./PriceTag";
 
 export function TripPage({ trip }: { trip: Trip }) {
@@ -79,7 +81,7 @@ export function TripPage({ trip }: { trip: Trip }) {
       <section aria-labelledby="overview-title" className="section-y">
         <div className="container-page flex flex-col gap-10 lg:flex-row lg:gap-14">
           <div className="lg:w-7/12">
-            <SectionHeading id="overview-title" eyebrow="Overview" title={`About the ${trip.category}`} />
+            <SectionHeading id="overview-title" eyebrow="Overview" title={`About the ${tripCategories[trip.category].singular}`} />
             <Reveal delay={100} className="mt-5 flex max-w-2xl flex-col gap-4 leading-relaxed text-slate">
               {trip.overview.map((paragraph) => (
                 <p key={paragraph.slice(0, 32)}>{paragraph}</p>
@@ -155,16 +157,21 @@ export function TripPage({ trip }: { trip: Trip }) {
               </ul>
             </Reveal>
           </div>
-          {trip.notes && (
-            <Reveal className="mt-8 rounded-[var(--radius-card)] bg-ice/25 p-6">
-              <h3 className="eyebrow text-slate">Good to know</h3>
-              <ul className="mt-3 flex flex-col gap-2 text-[15px] leading-relaxed text-slate">
-                {trip.notes.map((note) => (
-                  <li key={note}>{note}</li>
-                ))}
-              </ul>
+          <div className="mt-8 flex flex-col gap-8 lg:flex-row lg:items-start lg:gap-14">
+            {trip.notes && (
+              <Reveal className="rounded-[var(--radius-card)] bg-ice/25 p-6 lg:w-1/2">
+                <h3 className="eyebrow text-slate">Good to know</h3>
+                <ul className="mt-3 flex flex-col gap-2 text-[15px] leading-relaxed text-slate">
+                  {trip.notes.map((note) => (
+                    <li key={note}>{note}</li>
+                  ))}
+                </ul>
+              </Reveal>
+            )}
+            <Reveal delay={80} className="lg:w-1/2">
+              <CancellationPolicy />
             </Reveal>
-          )}
+          </div>
         </div>
       </section>
 
