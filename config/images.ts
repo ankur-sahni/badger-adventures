@@ -156,6 +156,14 @@ export const tripImages: Record<string, { hero: ImageAsset; gallery: ImageAsset[
       img("photo-1788238025460-b541321dc5f0", "Snow-covered mountains rising above a wide valley floor"),
     ],
   },
+  "deo-tibba-peak-expedition": {
+    hero: img("photo-1519229875649-6b8da16368fd", "Two climbers on a snow-covered mountain slope"),
+    gallery: [
+      img("photo-1573203655376-9089488d1f72", "A blue dome tent pitched below a snow-covered mountain"),
+      img("photo-1637419980533-1119de04312f", "A tent pitched on a snowy mountain at night"),
+      img("photo-1699361207152-20f9c61c8d30", "A climber ascending a steep snow-covered slope"),
+    ],
+  },
 };
 
 // Stand-in stock portraits for the placeholder reviews; replace with each reviewer's own photo, shared with consent.

@@ -786,7 +786,7 @@ export const treks: Trip[] = [
     pricePerPersonINR: 8200,
     shortDescription: "Six days below Deo Tibba to the turquoise glacial lake of Chota Chandratal.",
     overview: [
-      "Deo Tibba Base Camp sits below Deo Tibba (6,001 m) in the Pir Panjal near Manali, among glaciers, moraine and high alpine ground. The route climbs from Khanol through forest and the meadows of Seri to the remote camp at Tainta.",
+      "Deo Tibba Base Camp sits below Deo Tibba (5,985 m) in the Pir Panjal near Manali, among glaciers, moraine and high alpine ground. The route climbs from Khanol through forest and the meadows of Seri to the remote camp at Tainta.",
       "The high point is Chota Chandratal, a turquoise glacial lake at about 4,480 m surrounded by rock walls and snowfields. It is a remote, quieter trek for people who already have some trekking experience.",
     ],
     bestSeason:

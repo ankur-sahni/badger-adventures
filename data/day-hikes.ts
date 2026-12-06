@@ -19,7 +19,7 @@ export const dayHikes: Trip[] = [
     maxAltitudeM: 2300,
     maxAltitudeFt: 7550,
     difficulty: "Easy",
-    pricePerPersonINR: 4200,
+    pricePerPersonINR: 2200,
     shortDescription: "A gentle half-day walk through villages, orchards and deodar forest to Hadimba Temple.",
     overview: [
       "A half-day walk on the edge of Manali, from Kanyal village through apple orchards, traditional houses and deodar and pine forest to Dhungri. It is a quiet way to see village life and the valley away from the busy town streets.",
@@ -114,7 +114,7 @@ export const dayHikes: Trip[] = [
     maxAltitudeM: 3170,
     maxAltitudeFt: 10400,
     difficulty: "Easy",
-    pricePerPersonINR: 4200,
+    pricePerPersonINR: 2200,
     shortDescription: "A full day from Manali up through deodar forest to an open meadow with views of Deo Tibba.",
     overview: [
       "Lama Dugh is a wide meadow above Manali, ringed by deodar trees and mountains. The hike climbs from near Hadimba Temple through deodar and oak forest until the trees open onto the grassland.",
