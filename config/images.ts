@@ -148,6 +148,14 @@ export const tripImages: Record<string, { hero: ImageAsset; gallery: ImageAsset[
       img("photo-1605674206439-08b7ce7ef8c9", "Bare brown mountains above a glacial river in Lahaul"),
     ],
   },
+  "kanamo-peak-expedition": {
+    hero: img("photo-1737121470424-472fa7a1d56b", "Chicham Bridge over a deep canyon near Kibber, with Kanamo Peak behind"),
+    gallery: [
+      img("photo-1678776190513-e15a9334b41d", "Snow-covered rocky ridges above Kibber under a deep blue sky"),
+      img("photo-1746093846930-ab89242b9fb9", "Key Monastery on a hill above the Spiti River, below snowy peaks"),
+      img("photo-1671611049523-574d881fd9fc", "The Spiti River winding across a snowy valley floor below Kibber"),
+    ],
+  },
   "friendship-peak-expedition": {
     hero: img("photo-1643903096045-07741be1f245", "A climber with an ice axe ascending a snow-covered mountain"),
     gallery: [

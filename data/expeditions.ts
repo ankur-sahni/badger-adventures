@@ -388,4 +388,141 @@ export const expeditions: Trip[] = [
     heroImage: tripImages["deo-tibba-peak-expedition"].hero,
     galleryImages: tripImages["deo-tibba-peak-expedition"].gallery,
   },
+  {
+    slug: "kanamo-peak-expedition",
+    name: "Kanamo Peak Expedition",
+    category: "expedition",
+    featured: true,
+    order: 4,
+    region: "Spiti Valley",
+    route: "Manali to Manali",
+    durationDays: 9,
+    maxAltitudeM: 5964,
+    maxAltitudeFt: 19567,
+    difficulty: "Challenging",
+    pricePerPersonINR: 42000,
+    shortDescription: "A 5,964 m summit above Kibber village, in the high cold desert of Spiti.",
+    overview: [
+      "Kanamo Peak (5,964 m) rises above the traditional village of Kibber in the heart of Spiti Valley. It sits in the Trans-Himalaya, a land of barren slopes, wide open valleys and dramatic rock.",
+      "The journey crosses the Atal Tunnel and Kunzum Pass into Spiti, with a night in Kaza and two nights in Kibber to acclimatise before the trek to base camp and summit camp. Summit day crosses rocky slopes, loose scree and possible snow.",
+      "More than a climb, Kanamo is a chance to experience the raw beauty, isolation and wilderness of the Spiti Himalaya.",
+    ],
+    bestSeason:
+      "June to September. Spiti lies in the rain shadow of the Himalayas, so summers are fairly dry, but snow, strong winds and sudden weather changes can still affect summit day.",
+    fitnessLevel:
+      "Challenging. You sleep above 4,200 m from Day 3, and summit day is 8 to 12 hours over scree, rock and possible snow up to 5,964 m. Previous high-altitude trekking and 2 to 3 months of cardio and leg strength training are strongly recommended.",
+    howToReach: `The expedition starts and ends in Manali, with a hotel night on Day 1. Transport from Manali to Kaza and Kibber and back is included. ${reachManali}`,
+    itinerary: [
+      {
+        day: 1,
+        title: "Arrive in Manali",
+        facts: ["2,050 m (6,726 ft)", "Hotel in Manali"],
+        description:
+          "Arrive in Manali, check into the hotel and spend the day resting and getting ready. In the evening, the expedition team runs a briefing and an equipment check.",
+      },
+      {
+        day: 2,
+        title: "Manali to Kaza",
+        facts: ["Drive 185 to 200 km, 8 to 10 hrs", "Kaza, 3,800 m (12,467 ft)", "Hotel in Kaza"],
+        description:
+          "A long drive into Spiti through the Atal Tunnel, Gramphu, Chhatru, Batal and over Kunzum Pass. The green Himalayan valleys give way to the cold desert of Spiti. Rest at the hotel in Kaza.",
+      },
+      {
+        day: 3,
+        title: "Kaza to Kibber",
+        facts: ["Drive 19 km, 45 to 60 min", "Kibber, 4,270 m (14,009 ft)", "Homestay in Kibber"],
+        description:
+          "After breakfast, a short drive to Kibber village, surrounded by rugged mountains and wide open land. A good first taste of life at high altitude. Check into the homestay and rest.",
+      },
+      {
+        day: 4,
+        title: "Acclimatisation day at Kibber",
+        facts: ["Rest at 4,270 m", "Homestay in Kibber"],
+        description:
+          "A day for the body to adjust to the altitude, with a short, easy walk if the expedition leader thinks it is right. The team runs health checks and prepares for the trek ahead.",
+      },
+      {
+        day: 5,
+        title: "Kibber to Kanamo Base Camp",
+        facts: ["4,270 m to about 4,700 to 4,800 m", "Trek about 7.5 km, 6 to 7 hrs", "Camping"],
+        description:
+          "The trek begins from Kibber across the barren slopes of Spiti, gaining height gradually with wide views of the surrounding ranges. Reach base camp, settle into the tents and rest.",
+      },
+      {
+        day: 6,
+        title: "Base camp to summit camp",
+        facts: ["To about 5,100 to 5,200 m", "Trek about 2.5 km", "Camping"],
+        description:
+          "After breakfast, a climb to summit camp over ground that grows rockier and more exposed. Rest and prepare equipment for the summit attempt.",
+      },
+      {
+        day: 7,
+        title: "Summit Kanamo (5,964 m), return to base camp",
+        facts: ["Summit 5,964 m (19,567 ft)", "About 7 to 8 km, 8 to 12 hrs", "Early start"],
+        description:
+          "An early start for the summit, over rocky slopes, loose scree and possible snow, led by the expedition leader. From the top, wide views of the Trans-Himalayan ranges. We descend carefully past summit camp to base camp, depending on conditions.",
+      },
+      {
+        day: 8,
+        title: "Base camp to Kibber, drive to Kaza",
+        facts: ["Trek about 7.5 km, 3 to 4 hrs", "Drive 19 km", "Hotel in Kaza"],
+        description:
+          "Back down the same trail to Kibber, where the vehicle takes us to Kaza. A hotel night to relax after the expedition.",
+      },
+      {
+        day: 9,
+        title: "Kaza to Manali",
+        facts: ["Drive 185 to 200 km, 8 to 10 hrs"],
+        description:
+          "After breakfast, the drive back to Manali over Kunzum Pass and through the Atal Tunnel, where the expedition ends.",
+      },
+    ],
+    inclusions: [
+      "Hotel in Manali (1 night).",
+      "Hotel in Kaza (2 nights).",
+      "Homestay in Kibber (2 nights).",
+      "Camping during the expedition (3 nights).",
+      "Meals as per the expedition meal plan.",
+      "Transport from Manali to Kaza and back, and between Kaza and Kibber.",
+      "Experienced expedition leader and local support team.",
+      "Tents and sleeping arrangements while camping.",
+      "Kitchen and dining arrangements on the trek.",
+      "Trekking and camping equipment.",
+      "First-aid kit and emergency oxygen.",
+      "Required permits and permissions, confirmed before departure.",
+      "Safety briefing and expedition coordination.",
+    ],
+    exclusions: [
+      "Travel to Manali from your hometown.",
+      "Personal trekking clothing, shoes and backpacks.",
+      "Personal medicines and toiletries.",
+      "Travel and high-altitude evacuation insurance.",
+      "Extra hotel nights caused by delays.",
+      "Personal expenses and extra snacks.",
+      "Meals not listed in the package.",
+      "Rescue and evacuation costs.",
+      "Tips for guides, drivers and support staff.",
+      "GST, where applicable.",
+      "Anything not listed under inclusions.",
+    ],
+    notes: [
+      "Snow, strong winds and sudden weather changes can affect the summit attempt. The expedition leader decides on the day whether it is safe to go.",
+    ],
+    faqs: [
+      {
+        q: "Do I need mountaineering experience?",
+        a: "No formal course is needed, but previous high-altitude trekking is strongly recommended. Summit day is 8 to 12 hours over scree, rock and possible snow, and the expedition leader guides you through it.",
+      },
+      {
+        q: "Why two nights in Kibber?",
+        a: "Kibber is at 4,270 m. A rest and acclimatisation day there, with health checks, helps your body adjust before base camp and the summit.",
+      },
+      {
+        q: "How long is the drive to Spiti?",
+        a: "Manali to Kaza is about 185 to 200 km through the Atal Tunnel and over Kunzum Pass, 8 to 10 hours each way. Mountain roads are slow, so it takes a full day.",
+      },
+    ],
+    heroImage: tripImages["kanamo-peak-expedition"].hero,
+    galleryImages: tripImages["kanamo-peak-expedition"].gallery,
+  },
 ];
