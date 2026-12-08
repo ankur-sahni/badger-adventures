@@ -140,6 +140,14 @@ export const tripImages: Record<string, { hero: ImageAsset; gallery: ImageAsset[
       img("photo-1720882981421-f471d691ba3c", "Prayer flags strung across a mountainside"),
     ],
   },
+  "sara-umga-pass-trek": {
+    hero: img("photo-1656833111546-07d98abab448", "A line of trekkers crossing a snowfield below a rocky Himalayan peak"),
+    gallery: [
+      img("photo-1699020152050-7ac7197a97ac", "A river running through a snowy, forested valley near Tosh"),
+      img("photo-1688804470994-271ad19db477", "Trekkers walking up a river valley between green mountain slopes"),
+      img("photo-1605674206439-08b7ce7ef8c9", "Bare brown mountains above a glacial river in Lahaul"),
+    ],
+  },
   "friendship-peak-expedition": {
     hero: img("photo-1643903096045-07741be1f245", "A climber with an ice axe ascending a snow-covered mountain"),
     gallery: [

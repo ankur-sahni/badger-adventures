@@ -12,7 +12,7 @@ export function WhyChooseUs() {
   return (
     <section aria-labelledby="why-title" className="section-y bg-navy text-snow">
       <div className="container-page">
-        <SectionHeading id="why-title" eyebrow="Why Badger" title="What you can count on" tone="dark" />
+        <SectionHeading id="why-title" eyebrow="Why Unscaled Himalaya" title="What you can count on" tone="dark" />
         <ol className="mt-8 flex flex-wrap gap-y-8 lg:mt-10 lg:flex-nowrap">
           {reasons.map((reason, index) => (
             <li key={reason.title} className="w-1/2 pr-5 sm:pr-8 lg:w-1/4">

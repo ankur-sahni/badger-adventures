@@ -10,7 +10,7 @@ export type Credential = {
   detail: string;
 };
 
-// From the certificates supplied by Badger Adventures. Personal details are redacted in /public/certificates.
+// From the certificates supplied by Unscaled Himalaya. Personal details are redacted in /public/certificates.
 export const omPrakash = {
   name: "Om Prakash",
   role: "Co-founder",

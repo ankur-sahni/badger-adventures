@@ -2,7 +2,7 @@ import type { Trip } from "@/types";
 import { tripImages } from "@/config/images";
 import { reachManali } from "./shared";
 
-// Itineraries, inclusions and exclusions come from the Badger Adventures itinerary PDFs.
+// Itineraries, inclusions and exclusions come from the Unscaled Himalaya itinerary PDFs.
 // TODO: verify with guides: altitudes, best season, fitness and FAQ text (season and access researched online).
 
 export const dayHikes: Trip[] = [

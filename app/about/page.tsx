@@ -7,7 +7,7 @@ import { Founders } from "@/components/about/Founders";
 export const metadata = pageMetadata({
   title: "About Us: A Manali Trekking Company Run by Its Founders",
   description:
-    "Badger Adventures is a Manali trekking and expedition company run by its two founders, who plan every route, with certified guides leading every group.",
+    "Unscaled Himalaya is a Manali trekking and expedition company run by its two founders, who plan every route, with certified guides leading every group.",
   path: "/about",
   image: images.about,
 });
@@ -17,7 +17,7 @@ export default function AboutPage() {
     <>
       <PageHeader
         eyebrow="About us"
-        title="The people behind Badger Adventures"
+        title="The people behind Unscaled Himalaya"
         intro="A Manali company that plans every trek itself, with certified guides leading the groups on the trail."
       />
       <About />

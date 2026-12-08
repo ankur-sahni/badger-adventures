@@ -78,5 +78,5 @@ export function enquirySummary(data: Enquiry) {
 }
 
 export function enquiryWhatsAppMessage(data: Enquiry) {
-  return `Hi Badger Adventures, I'd like to enquire about ${data.trip || "a trip"}.\n\n${enquirySummary(data)}`;
+  return `Hi Unscaled Himalaya, I'd like to enquire about ${data.trip || "a trip"}.\n\n${enquirySummary(data)}`;
 }

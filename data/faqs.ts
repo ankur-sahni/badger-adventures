@@ -1,6 +1,6 @@
 import type { Faq } from "@/types";
 
-// TODO: replace with real content (answers reviewed by the Badger Adventures team).
+// TODO: replace with real content (answers reviewed by the Unscaled Himalaya team).
 export const homeFaqs: Faq[] = [
   {
     q: "How fit do I need to be?",

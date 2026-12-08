@@ -5,5 +5,5 @@ export function whatsappUrl(message: string = site.defaultWhatsAppMessage) {
 }
 
 export function tripWhatsAppMessage(tripName: string) {
-  return `Hi Badger Adventures, I'm interested in ${tripName}.`;
+  return `Hi Unscaled Himalaya, I'm interested in ${tripName}.`;
 }

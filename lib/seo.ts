@@ -45,8 +45,10 @@ export function tripMetadata(trip: Trip): Metadata {
     trip.category !== "expedition"
       ? `${trip.maxAltitudeFt.toLocaleString("en-IN")} ft`
       : `${trip.maxAltitudeM.toLocaleString("en-IN")} m`;
+  // Day hikes are all in Manali; multi-day trips only say so when they start there (not Kasol, Fancha or Tosh).
+  const fromManali = isDayHike || trip.route.startsWith("Manali") ? " from Manali" : "";
   return pageMetadata({
-    title: isDayHike ? `${trip.name} from Manali` : `${trip.name} from Manali (${days}, ${altitude})`,
+    title: isDayHike ? `${trip.name}${fromManali}` : `${trip.name}${fromManali} (${days}, ${altitude})`,
     description: isDayHike
       ? `${trip.shortDescription} ${trip.difficulty} guided day hike with timings, inclusions and price.`
       : `${trip.shortDescription} ${trip.difficulty} · ${days} · day-by-day itinerary, inclusions and price.`,

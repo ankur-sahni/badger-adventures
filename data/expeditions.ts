@@ -2,7 +2,7 @@ import type { Trip } from "@/types";
 import { tripImages } from "@/config/images";
 import { reachManali } from "./shared";
 
-// Itineraries, inclusions and exclusions come from the Badger Adventures itinerary PDFs.
+// Itineraries, inclusions and exclusions come from the Unscaled Himalaya itinerary PDFs.
 // TODO: verify with guides: load-ferry altitude, reserve day and FAQ text.
 
 const expeditionPorterNotes = [
@@ -89,8 +89,8 @@ export const expeditions: Trip[] = [
       "Oxygen cylinders and a fully equipped first-aid kit.",
       "Sleeping bags, mattresses, tents, dining and kitchen tents and utensils.",
       "Technical gear: static and dynamic ropes, helmet, ice axe, harness, carabiners, mountaineering boots and crampons, plus descender, jumar, pitons and slings when needed.",
-      "Insurance cover for Badger Adventures staff.",
-      "Summit certificate from Badger Adventures.",
+      "Insurance cover for Unscaled Himalaya staff.",
+      "Summit certificate from Unscaled Himalaya.",
     ],
     exclusions: [
       "Hotel stay in Manali on the last day.",
@@ -204,7 +204,7 @@ export const expeditions: Trip[] = [
       "Mountaineering-qualified trek leaders, guides and support staff.",
       "Transport from Manali to Bharatpur and back.",
       "Technical gear: climbing ropes, ice axe, harness, carabiners, mountaineering boots, crampons and gaiters.",
-      "Insurance cover for Badger Adventures staff.",
+      "Insurance cover for Unscaled Himalaya staff.",
     ],
     exclusions: [
       "Hotel stay and meals in Manali on the last day.",
@@ -355,8 +355,8 @@ export const expeditions: Trip[] = [
       "Oxygen cylinders and a fully equipped first-aid kit.",
       "Sleeping bags, mattresses, tents, dining and kitchen tents and utensils.",
       "Technical gear: static and dynamic ropes, helmet, ice axe, harness, carabiners, mountaineering boots and crampons, plus descender, jumar, pitons and slings when needed.",
-      "Insurance cover for Badger Adventures staff.",
-      "Summit certificate from Badger Adventures.",
+      "Insurance cover for Unscaled Himalaya staff.",
+      "Summit certificate from Unscaled Himalaya.",
     ],
     exclusions: [
       "Hotel stay in Manali on the last day.",

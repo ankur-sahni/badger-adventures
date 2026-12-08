@@ -2,7 +2,7 @@ import type { Trip } from "@/types";
 import { tripImages } from "@/config/images";
 import { reachManali, standardTrekExclusions } from "./shared";
 
-// Itineraries, inclusions and exclusions come from the Badger Adventures itinerary PDFs.
+// Itineraries, inclusions and exclusions come from the Unscaled Himalaya itinerary PDFs.
 // TODO: verify with guides: altitudes, best season, fitness and FAQ text (season and access researched online).
 
 export const treks: Trip[] = [
@@ -62,7 +62,7 @@ export const treks: Trip[] = [
       "Transport from Manali to Rumsu and back.",
       "Experienced trek leader, local guides and support staff.",
       "Porters or mules for common camping equipment.",
-      "Trek completion certificate from Badger Adventures.",
+      "Trek completion certificate from Unscaled Himalaya.",
     ],
     exclusions: [
       "Breakfast on Day 1 and lunch on Day 3.",
@@ -304,7 +304,7 @@ export const treks: Trip[] = [
       "First-aid kit and emergency oxygen.",
       "Porters or mules for common camping and kitchen equipment.",
       "Safety equipment, including static rescue ropes and seat harnesses.",
-      "Insurance cover for Badger Adventures staff.",
+      "Insurance cover for Unscaled Himalaya staff.",
       "Transport from Manali to Kulang and back.",
       "Forest entry permits, camping fees and all campsite arrangements.",
     ],
@@ -386,7 +386,7 @@ export const treks: Trip[] = [
       "First-aid kit and emergency oxygen.",
       "Porters or mules for common camping and kitchen equipment.",
       "Safety equipment, including static rescue ropes and seat harnesses.",
-      "Insurance cover for Badger Adventures staff.",
+      "Insurance cover for Unscaled Himalaya staff.",
       "Transport from Manali to Sissu and back.",
       "Forest entry permits, camping fees and all campsite arrangements.",
     ],
@@ -565,7 +565,7 @@ export const treks: Trip[] = [
       "Transport from Manali to Solang Valley and back.",
       "Experienced mountaineering and trek leader.",
       "Porters or mules for common equipment.",
-      "Achievement certificate from Badger Adventures.",
+      "Achievement certificate from Unscaled Himalaya.",
     ],
     exclusions: [
       "Transport between Manali and the nearest airport or railway station.",
@@ -691,6 +691,123 @@ export const treks: Trip[] = [
     ],
     heroImage: tripImages["shrikhand-mahadev-trek"].hero,
     galleryImages: tripImages["shrikhand-mahadev-trek"].gallery,
+  },
+  {
+    slug: "sara-umga-pass-trek",
+    name: "Sara Umga Pass Trek",
+    category: "trek",
+    featured: true,
+    order: 13,
+    region: "Parvati Valley to Lahaul",
+    route: "Tosh to Manali",
+    durationDays: 7,
+    maxAltitudeM: 5010,
+    maxAltitudeFt: 16437,
+    difficulty: "Challenging",
+    pricePerPersonINR: 52000,
+    shortDescription: "A high crossing from the green Parvati Valley to the dry mountains of Lahaul.",
+    overview: [
+      "Sara Umga Pass links the Parvati Valley in Kullu with Lahaul. The route follows the Tosh Nallah from Tosh village through forest and alpine meadows, then climbs past a chain of high camps with views of the Tichu Glacier and the peaks above the Tosh Valley.",
+      "The pass, at about 5,010 m, is crossed over snow, rock and glacial ground before the trail drops into the open, dry mountains of Lahaul. Seven days from green valley to high desert make it a true crossover trek for experienced trekkers.",
+    ],
+    bestSeason: "July to September.",
+    fitnessLevel:
+      "Difficult. Most days are 5 to 8 hours over rocky moraine, boulders and snow, and the pass day is about 8 hours up to 5,010 m. You need good endurance and previous high-altitude trekking experience.",
+    howToReach:
+      "The trek starts at Tosh village at the head of the Parvati Valley, beyond Kasol and Barshaini. The nearest airport is Bhuntar (Kullu). Travel to Tosh is not included. The trek ends at Chota Dhara in Lahaul, and the drive from there to Manali is included.",
+    itinerary: [
+      {
+        day: 1,
+        title: "Tosh to Buddhaban",
+        facts: ["2,400 m to 3,020 m (9,908 ft)", "Trek 4 to 5 km, 4 to 5 hrs", "Easy to moderate"],
+        description:
+          "We meet the trek team at Tosh village in the Parvati Valley and set off along the Tosh Nallah. The trail passes green forest and wooden bridges, gaining height steadily to Buddhaban, a quiet campsite among alpine meadows. Overnight in tents.",
+      },
+      {
+        day: 2,
+        title: "Buddhaban to Sharam Thach",
+        facts: ["3,020 m to 3,505 m (11,499 ft)", "Trek 6 to 8 km, 6 to 7 hrs", "Moderate to difficult"],
+        description:
+          "After breakfast the trail climbs through open grassland and rocky sections. The tree line falls away and the views open up to the surrounding peaks and the Tichu Glacier. Overnight at Sharam Thach.",
+      },
+      {
+        day: 3,
+        title: "Sharam Thach to Shamshi Thach",
+        facts: ["3,505 m to 3,850 m (12,631 ft)", "Trek 4 to 6 km, about 5 hrs", "Moderate to difficult"],
+        description:
+          "A steep climb over rocky, uneven ground along the upper Tosh Valley, crossing small streams and stretches of glacial terrain. The mountain views grow with every hour. A warm dinner and overnight at Shamshi Thach.",
+      },
+      {
+        day: 4,
+        title: "Shamshi Thach to Kuta Thach",
+        facts: ["3,850 m to 4,100 m (13,451 ft)", "Trek 6 to 9 km, 7 to 8 hrs", "Moderate to difficult"],
+        description:
+          "The route gets harder, over moraine, loose stones and boulders, with both gradual and steep climbs. Glaciers and high peaks surround the trail to Kuta Thach, the camp below Sara Umga Pass, where we prepare for the crossing.",
+      },
+      {
+        day: 5,
+        title: "Kuta Thach over Sara Umga Pass to Putiruni",
+        facts: ["Pass at about 5,010 m (16,437 ft)", "Trek 10 to 12 km, about 8 hrs", "Difficult"],
+        description:
+          "The hardest day. We start early to cross the pass in good weather, climbing at a steady pace over snow, rock and glacial ground. From the top, the Parvati Valley lies on one side and the bare mountains of Lahaul on the other. The descent to Putiruni crosses snow patches and loose stones, so we move carefully. Dinner and rest at camp.",
+      },
+      {
+        day: 6,
+        title: "Putiruni to Chota Dhara",
+        facts: ["Down to 3,700 m (12,139 ft)", "Trek 5 to 7 km, about 6 hrs", "Easy to moderate"],
+        description:
+          "An easier day after the pass. The trail descends through rocky ground and open valleys as the landscape turns to the dry slopes of Lahaul. Our last evening in the mountains at Chota Dhara.",
+      },
+      {
+        day: 7,
+        title: "Chota Dhara to Manali",
+        facts: ["Drive 100 to 120 km, 4 to 5 hrs depending on roads"],
+        description:
+          "After breakfast we pack up and drive to Manali through the high valleys and rivers of Lahaul, ending the trek in Manali.",
+      },
+    ],
+    inclusions: [
+      "Camping accommodation throughout the trek.",
+      "All meals during the trek.",
+      "Experienced trek leader and local mountain guides.",
+      "Support staff and camping crew.",
+      "Sleeping bags and sleeping mattresses.",
+      "Kitchen and dining equipment.",
+      "First-aid kit and basic medical support.",
+      "Trekking and camping equipment needed for the route.",
+      "Permits and forest entry fees.",
+      "Transport from Chota Dhara to Manali.",
+      "Technical safety equipment as the route requires.",
+    ],
+    exclusions: [
+      "Travel to Tosh, and your journey home from Manali.",
+      "Personal expenses such as extra snacks and drinks.",
+      "Personal trekking clothing, shoes and backpacks.",
+      "Personal porter or backpack offloading.",
+      "Travel and high-altitude rescue insurance.",
+      "Emergency evacuation and helicopter rescue costs.",
+      "Extra accommodation or meals caused by unforeseen delays.",
+      "Anything not listed under inclusions.",
+    ],
+    notes: [
+      "We cross Sara Umga Pass only when weather and snow conditions are safe, so the pass day can shift.",
+    ],
+    faqs: [
+      {
+        q: "How hard is the Sara Umga Pass trek?",
+        a: "It is graded difficult. Days 4 and 5 cross moraine, boulders and snow, and the pass day is about 8 hours up to roughly 5,010 m. Previous high-altitude trekking experience is strongly recommended.",
+      },
+      {
+        q: "Where does the trek start and end?",
+        a: "It starts at Tosh village in the Parvati Valley and finishes at Chota Dhara in Lahaul. The drive from Chota Dhara to Manali is included; getting to Tosh is not.",
+      },
+      {
+        q: "Can I offload my backpack?",
+        a: "Yes, a porter can carry your backpack for an extra charge. Tell us when you book so we can arrange it.",
+      },
+    ],
+    heroImage: tripImages["sara-umga-pass-trek"].hero,
+    galleryImages: tripImages["sara-umga-pass-trek"].gallery,
   },
   {
     slug: "khanpari-tibba-trek",
@@ -846,8 +963,8 @@ export const treks: Trip[] = [
       "Dome or alpine tents on a sharing basis; twin-sharing available at extra cost.",
       "Oxygen cylinders and a fully equipped first-aid kit.",
       "Sleeping bags, mattresses, tents, dining and kitchen tents and utensils.",
-      "Insurance cover for Badger Adventures staff.",
-      "Trek completion certificate from Badger Adventures.",
+      "Insurance cover for Unscaled Himalaya staff.",
+      "Trek completion certificate from Unscaled Himalaya.",
     ],
     exclusions: [
       "Hotel stay in Manali on the last day.",

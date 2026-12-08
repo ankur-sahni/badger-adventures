@@ -9,7 +9,7 @@ import { Reviews } from "@/components/home/Reviews";
 import { Contact } from "@/components/home/Contact";
 
 export const metadata = pageMetadata({
-  title: "Trekking in Manali & Himalayan Expeditions | Badger Adventures",
+  title: "Trekking in Manali & Himalayan Expeditions | Unscaled Himalaya",
   description:
     "Small-group trekking in Manali and Himalayan expeditions from Manali, from first treks like Bhrigu Lake to Friendship Peak and Yunam. Clear plans, local guides.",
   path: "/",

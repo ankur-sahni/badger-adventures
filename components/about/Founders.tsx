@@ -27,7 +27,7 @@ export function Founders() {
             id="founders-title"
             eyebrow="The founders"
             title="Planned by us, led by certified guides"
-            subtitle="Badger Adventures is run by its two founders. They plan every route, departure and team, and our certified guides lead the groups on the trail."
+            subtitle="Unscaled Himalaya is run by its two founders. They plan every route, departure and team, and our certified guides lead the groups on the trail."
           />
           <ul className="mt-6 flex flex-col gap-x-8 gap-y-4 sm:flex-row">
             {founders.map((founder, index) => (

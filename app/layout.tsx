@@ -25,8 +25,8 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Trekking in Manali & Himalayan Expeditions | Badger Adventures",
-    template: "%s | Badger Adventures",
+    default: "Trekking in Manali & Himalayan Expeditions | Unscaled Himalaya",
+    template: "%s | Unscaled Himalaya",
   },
   description: site.description,
 };

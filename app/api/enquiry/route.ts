@@ -1,7 +1,7 @@
 import { enquiryTripOptions } from "@/lib/trips";
 import { enquirySummary, validateEnquiry } from "@/lib/enquiry";
 
-const DEFAULT_FROM = "Badger Adventures <onboarding@resend.dev>";
+const DEFAULT_FROM = "Unscaled Himalaya <onboarding@resend.dev>";
 
 export async function POST(request: Request) {
   let body: unknown;
