@@ -5,6 +5,7 @@ import { SplitWords } from "@/components/SplitWords";
 import { ButtonLink } from "@/components/Button";
 import { Accordion } from "@/components/Accordion";
 import { FaqAccordion } from "@/components/FaqAccordion";
+import { FaqHelpCard } from "@/components/FaqHelpCard";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -19,6 +20,7 @@ import {
   tripPhotoTransitionName,
 } from "@/lib/trips";
 import { faqPageSchema, touristTripSchema } from "@/lib/seo";
+import { tripWhatsAppMessage } from "@/lib/whatsapp";
 import { EnquiryTrustLine } from "@/components/EnquiryTrustLine";
 import { CancellationPolicy } from "./CancellationPolicy";
 import { PriceTag } from "./PriceTag";
@@ -222,12 +224,16 @@ export function TripPage({ trip }: { trip: Trip }) {
       </section>
 
       <section aria-labelledby="trip-faq-title" className="section-y bg-ice/25">
-        <div className="container-page flex flex-col gap-8 lg:flex-row lg:gap-14">
-          <div className="lg:w-5/12">
+        {/* Grid so the help card sits under the heading on desktop but after the questions on phones. */}
+        <div className="container-page grid gap-8 lg:grid-cols-12 lg:grid-rows-[auto_1fr] lg:gap-x-14">
+          <div className="lg:col-span-5">
             <SectionHeading id="trip-faq-title" eyebrow="FAQ" title={`${trip.name} questions`} />
           </div>
-          <Reveal delay={100} className="lg:w-7/12">
+          <Reveal delay={100} className="lg:col-span-7 lg:row-span-2">
             <FaqAccordion items={trip.faqs} />
+          </Reveal>
+          <Reveal delay={180} className="lg:col-span-5 lg:self-start">
+            <FaqHelpCard message={tripWhatsAppMessage(trip.name)} />
           </Reveal>
         </div>
       </section>

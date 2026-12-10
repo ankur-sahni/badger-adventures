@@ -810,6 +810,155 @@ export const treks: Trip[] = [
     galleryImages: tripImages["sara-umga-pass-trek"].gallery,
   },
   {
+    slug: "pin-parvati-pass-trek",
+    name: "Pin Parvati Pass Trek",
+    category: "trek",
+    featured: true,
+    order: 14,
+    region: "Parvati Valley to Spiti",
+    route: "Barsheni to Manali",
+    durationDays: 11,
+    maxAltitudeM: 5289,
+    maxAltitudeFt: 17352,
+    difficulty: "Challenging",
+    pricePerPersonINR: 52000,
+    shortDescription: "A long, remote crossing from the forests of the Parvati Valley to the high desert of Spiti.",
+    overview: [
+      "Pin Parvati Pass joins the green Parvati Valley in Kullu with the dry Pin Valley in Spiti. From Barsheni the trail climbs past Kheerganga, then follows the Parvati River for days through forest, meadows and boulder fields to Mantalai Lake at its source.",
+      "Above Mantalai the route climbs moraine and glacier to the pass at 5,289 m, then drops into the bare, open landscape of the Pin Valley. It is one of the hardest crossings in Himachal, with long days, river crossings and snow, and is meant for experienced high-altitude trekkers.",
+    ],
+    bestSeason: "Mid-July to mid-September.",
+    fitnessLevel:
+      "Extremely difficult. Most days are 5 to 7 hours, the pass day is 7 to 8 hours over snow and glacier up to 5,289 m, and the route has river crossings, moraine and loose rock. You need excellent endurance and previous high-altitude trekking experience.",
+    howToReach:
+      "The trek starts at Barsheni, at the head of the Parvati Valley, about 50 km by road from Bhuntar (Kullu) airport. Travel to Barsheni is not included. The trek ends at Mudh in Spiti, and the drives from Mudh to Kaza and from Kaza to Manali are included.",
+    itinerary: [
+      {
+        day: 1,
+        title: "Arrive in Barsheni",
+        facts: ["2,080 m (6,824 ft)", "About 50 km by road from Bhuntar"],
+        description:
+          "Reach Barsheni, the starting point of the trek, check into the hotel and meet the team. We check personal gear, go through the route and the basic safety plan, and settle in for the night. Overnight in a hotel or guesthouse.",
+      },
+      {
+        day: 2,
+        title: "Barsheni to Kheerganga",
+        facts: ["2,080 m to 2,960 m (9,711 ft)", "Trek about 8 km, 5 to 6 hrs"],
+        description:
+          "After breakfast we set off from Barsheni. The trail climbs gradually through forest and small clearings with views down the Parvati Valley. We reach Kheerganga, settle into camp and rest. Overnight in tents.",
+      },
+      {
+        day: 3,
+        title: "Kheerganga to Tunda Bhuj",
+        facts: ["2,960 m to 3,200 m (10,499 ft)", "Trek about 11.5 km, 6 to 7 hrs"],
+        description:
+          "The trail follows the Parvati River through forest, rocky paths and several small streams. The trees gradually give way to open meadows and mountain slopes before we camp at Tunda Bhuj.",
+      },
+      {
+        day: 4,
+        title: "Tunda Bhuj to Thakur Kuan",
+        facts: ["3,200 m to 3,620 m (11,877 ft)", "Trek about 5.5 km, 4 to 5 hrs"],
+        description:
+          "Deeper into the upper Parvati Valley, over rocky sections and river crossings around Pandu Pul, a natural rock bridge. The ground is uneven, so we walk carefully. Camp and rest at Thakur Kuan.",
+      },
+      {
+        day: 5,
+        title: "Thakur Kuan to Odi Thach",
+        facts: ["3,620 m to 3,815 m (12,516 ft)", "Trek about 9.5 km, 5 to 6 hrs"],
+        description:
+          "Through open meadows, rocky patches and streams, the valley widens as we leave the lower forests behind. We reach Odi Thach by afternoon and spend the rest of the day resting and preparing for the climb ahead.",
+      },
+      {
+        day: 6,
+        title: "Odi Thach to Mantalai Lake",
+        facts: ["3,815 m to 4,096 m (13,438 ft)", "Trek about 10.5 km, 6 to 7 hrs"],
+        description:
+          "Over rocky ground and streams to Mantalai Lake, the source of the Parvati River and a key point on the route. The land turns rugged and alpine as we approach. Camp by the lake and a full rest.",
+      },
+      {
+        day: 7,
+        title: "Mantalai Lake to Base Camp I",
+        facts: ["4,096 m to 4,800 m (15,748 ft)", "Trek about 4.5 km, 5 to 6 hrs"],
+        description:
+          "A short but steep climb over loose rock and moraine at high altitude. At Base Camp I we check the weather, prepare gear and go through the plan for the pass crossing. Overnight at a high camp.",
+      },
+      {
+        day: 8,
+        title: "Cross Pin Parvati Pass (5,289 m) to Base Camp II",
+        facts: ["Pass at 5,289 m (17,352 ft), camp at 4,800 m", "Trek about 6.5 km, 7 to 8 hrs"],
+        description:
+          "The main day of the trek. We start early and climb steeply over snow and glacier to Pin Parvati Pass at 5,289 m. After a short stop for the views, we descend carefully over snow and uneven ground to Base Camp II on the Spiti side.",
+      },
+      {
+        day: 9,
+        title: "Base Camp II to Wichkurung Thach",
+        facts: ["4,800 m to 3,500 m (11,483 ft)", "Trek about 11.5 km, 5 to 6 hrs"],
+        description:
+          "A long descent into a very different world of dry slopes, rocky trails and wide open spaces. We take it steadily with breaks along the way and camp at Wichkurung Thach.",
+      },
+      {
+        day: 10,
+        title: "Wichkurung Thach to Mudh, drive to Kaza",
+        facts: ["To Mudh 3,970 m, then Kaza 3,800 m (12,467 ft)", "Trek about 15.5 km, 5 to 6 hrs", "Drive about 50 km, 1.5 to 2 hrs"],
+        description:
+          "The last trekking day crosses the open Pin Valley to Mudh village, with Spiti's dry peaks all around. Our vehicle meets us at Mudh for the drive to Kaza. A hot shower and a comfortable night in a hotel or guesthouse.",
+      },
+      {
+        day: 11,
+        title: "Kaza to Manali",
+        facts: ["Drive about 200 km, 8 to 10 hrs depending on roads"],
+        description:
+          "After breakfast we drive from Kaza through Spiti and over Kunzum Pass to Manali, subject to road conditions. We reach Manali by evening, where the trek ends.",
+      },
+    ],
+    inclusions: [
+      "1 night in a hotel or guesthouse at Barsheni and 1 night at Kaza, on a sharing basis.",
+      "Camping accommodation on trek days, with sleeping tents and mattresses.",
+      "Meals from Day 1 dinner to the last day's breakfast: breakfast, packed lunch, evening tea with snacks and dinner on trek days.",
+      "Experienced trek leader and local mountain guides.",
+      "Cook, support staff and camping crew.",
+      "Dining tent, kitchen setup and common camping equipment.",
+      "First-aid kit and emergency oxygen.",
+      "Permits and permissions for the route.",
+      "Luggage support as per the package.",
+      "Transport from Mudh to Kaza and from Kaza to Manali.",
+      "Route management, camp setup and dismantling.",
+    ],
+    exclusions: [
+      "Travel to Barsheni, whether from your home city or from Manali.",
+      "Personal trekking gear such as shoes, backpack, jackets, gloves and trekking poles.",
+      "Personal sleeping bag, unless arranged separately.",
+      "Personal medicines and medical expenses.",
+      "Travel and high-altitude evacuation insurance.",
+      "Helicopter rescue and emergency evacuation costs.",
+      "Extra hotel nights or meals caused by weather or other delays.",
+      "Personal expenses such as snacks, drinks and shopping.",
+      "Tips for guides, drivers and support staff.",
+      "GST, if applicable.",
+      "Anything not listed under inclusions.",
+    ],
+    notes: [
+      "Keep one extra day after the trek as a buffer for bad weather or difficult trail conditions. If we finish on time, you can use it for onward travel. Accommodation on the buffer day is not included and should be arranged in advance.",
+      "We cross Pin Parvati Pass only when weather and snow conditions are safe, so the pass day can shift.",
+    ],
+    faqs: [
+      {
+        q: "How hard is the Pin Parvati Pass trek?",
+        a: "It is graded extremely difficult. The route has river crossings, moraine, snow and glacier, and the pass day is 7 to 8 hours up to 5,289 m. Previous high-altitude trekking experience is essential.",
+      },
+      {
+        q: "Where does the trek start and end?",
+        a: "It starts at Barsheni in the Parvati Valley and the walking ends at Mudh in Spiti's Pin Valley. The drives from Mudh to Kaza and from Kaza to Manali are included; getting to Barsheni is not.",
+      },
+      {
+        q: "Why should I keep a buffer day?",
+        a: "Weather and trail conditions near the pass can force a day's wait. Keeping one spare day before your onward travel means a delay won't make you miss a train or flight.",
+      },
+    ],
+    heroImage: tripImages["pin-parvati-pass-trek"].hero,
+    galleryImages: tripImages["pin-parvati-pass-trek"].gallery,
+  },
+  {
     slug: "khanpari-tibba-trek",
     name: "Khanpari Tibba Trek",
     category: "trek",

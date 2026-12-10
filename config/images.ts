@@ -148,6 +148,14 @@ export const tripImages: Record<string, { hero: ImageAsset; gallery: ImageAsset[
       img("photo-1605674206439-08b7ce7ef8c9", "Bare brown mountains above a glacial river in Lahaul"),
     ],
   },
+  "pin-parvati-pass-trek": {
+    hero: img("photo-1737475616882-7e905570ab24", "Snow-capped peaks above the brown slopes of the Pin Valley in Spiti"),
+    gallery: [
+      img("photo-1646546171914-a6ec34c4f768", "A trekker on a dark forest trail lined with giant tree roots"),
+      img("photo-1581791534721-e599df4417f7", "The Parvati River rushing over boulders below pine forest"),
+      img("photo-1737475697061-4f7b4a6d6222", "A wide, dry river valley between bare mountains in the Pin Valley"),
+    ],
+  },
   "kanamo-peak-expedition": {
     hero: img("photo-1737121470424-472fa7a1d56b", "Chicham Bridge over a deep canyon near Kibber, with Kanamo Peak behind"),
     gallery: [
