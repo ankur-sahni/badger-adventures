@@ -1,5 +1,6 @@
 import { galleryImages } from "@/config/images";
-import { pageMetadata } from "@/lib/seo";
+import { breadcrumbSchema, pageMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 import { PageHeader } from "@/components/PageHeader";
 import { GalleryGrid } from "@/components/gallery/GalleryGrid";
 
@@ -14,6 +15,7 @@ export const metadata = pageMetadata({
 export default function GalleryPage() {
   return (
     <>
+      <JsonLd data={breadcrumbSchema([{ name: "Gallery", path: "/gallery" }])} />
       <PageHeader
         eyebrow="Gallery"
         title="From the trail"

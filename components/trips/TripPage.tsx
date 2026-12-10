@@ -19,7 +19,7 @@ import {
   tripCategories,
   tripPhotoTransitionName,
 } from "@/lib/trips";
-import { faqPageSchema, touristTripSchema } from "@/lib/seo";
+import { faqPageSchema, touristTripSchema, tripBreadcrumbSchema } from "@/lib/seo";
 import { tripWhatsAppMessage } from "@/lib/whatsapp";
 import { EnquiryTrustLine } from "@/components/EnquiryTrustLine";
 import { CancellationPolicy } from "./CancellationPolicy";
@@ -41,6 +41,7 @@ export function TripPage({ trip }: { trip: Trip }) {
     <>
       <JsonLd data={touristTripSchema(trip)} />
       <JsonLd data={faqPageSchema(trip.faqs)} />
+      <JsonLd data={tripBreadcrumbSchema(trip)} />
       <section className="relative isolate flex h-[62svh] min-h-[26rem] max-h-[36rem] items-end overflow-hidden text-snow">
         <ViewTransition name={tripPhotoTransitionName(trip.slug)} share="morph" default="none">
           <div className="absolute inset-0 -z-20 overflow-hidden bg-navy">

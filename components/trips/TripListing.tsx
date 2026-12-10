@@ -1,5 +1,7 @@
 import type { TripCategory } from "@/types";
-import { getTrips } from "@/lib/trips";
+import { getTrips, tripCategories } from "@/lib/trips";
+import { breadcrumbSchema, tripListSchema } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 import { PageHeader } from "@/components/PageHeader";
 import { Reveal } from "@/components/Reveal";
 import { TripCard } from "./TripCard";
@@ -15,6 +17,8 @@ export function TripListing({ category, eyebrow, title, intro }: TripListingProp
   const trips = getTrips(category);
   return (
     <>
+      <JsonLd data={tripListSchema(category)} />
+      <JsonLd data={breadcrumbSchema([{ name: title, path: tripCategories[category].path }])} />
       <PageHeader eyebrow={eyebrow} title={title} intro={intro} />
       <section aria-label={title} className="section-y">
         <ul className="container-page flex flex-wrap gap-5">

@@ -1,5 +1,5 @@
 import { homeFaqs } from "@/data/faqs";
-import { faqPageSchema, pageMetadata, travelAgencySchema } from "@/lib/seo";
+import { faqPageSchema, pageMetadata, travelAgencySchema, websiteSchema } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
 import { Hero } from "@/components/home/Hero";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
@@ -20,6 +20,7 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={travelAgencySchema()} />
+      <JsonLd data={websiteSchema()} />
       <JsonLd data={faqPageSchema(homeFaqs)} />
       <Hero />
       <TripsSection

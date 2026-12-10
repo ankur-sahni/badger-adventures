@@ -3,7 +3,8 @@ import type { Faq, ImageAsset, Trip } from "@/types";
 import { site } from "@/config/site";
 import { images } from "@/config/images";
 import { omPrakash, rahulNegi } from "@/data/founders";
-import { itineraryLabel, tripHref } from "./trips";
+import type { TripCategory } from "@/types";
+import { allTrips, getTrips, itineraryLabel, tripCategories, tripHref } from "./trips";
 
 type PageMetaInput = {
   title: string;
@@ -59,6 +60,9 @@ export function tripMetadata(trip: Trip): Metadata {
 
 const absolute = (path: string) => new URL(path, site.url).toString();
 
+const prices = allTrips.map((trip) => trip.pricePerPersonINR);
+const inr = (amount: number) => `₹${amount.toLocaleString("en-IN")}`;
+
 export function travelAgencySchema() {
   return {
     "@context": "https://schema.org",
@@ -67,15 +71,21 @@ export function travelAgencySchema() {
     name: site.name,
     url: absolute("/"),
     description: site.description,
+    logo: absolute("/apple-icon.png"),
     image: images.hero.src,
     telephone: site.phones[0].tel,
+    priceRange: `${inr(Math.min(...prices))} to ${inr(Math.max(...prices))} per person`,
     address: {
       "@type": "PostalAddress",
       addressLocality: site.address.locality,
       addressRegion: site.address.region,
       addressCountry: site.address.country,
     },
-    areaServed: "Himachal Pradesh, India",
+    geo: { "@type": "GeoCoordinates", latitude: 32.2432, longitude: 77.1892 },
+    areaServed: ["Manali", "Kullu Valley", "Parvati Valley", "Lahaul", "Spiti Valley", "Himachal Pradesh"].map(
+      (name) => ({ "@type": "Place", name }),
+    ),
+    knowsAbout: ["Himalayan trekking", "Mountaineering expeditions", "Day hikes in Manali", "High-altitude acclimatisation"],
     sameAs: [site.instagram.url],
     founder: [
       {
@@ -104,6 +114,64 @@ export function travelAgencySchema() {
   };
 }
 
+// One self-contained factual sentence that answer engines can quote without the rest of the page.
+export function tripSummary(trip: Trip) {
+  const { singular } = tripCategories[trip.category];
+  const article = /^(8|11|18)/.test(String(trip.durationDays)) ? "an" : "a";
+  const length = trip.durationDays === 1 ? `a guided ${singular}` : `${article} ${trip.durationDays}-day ${singular}`;
+  const height = `${trip.maxAltitudeM.toLocaleString("en-IN")} m (${trip.maxAltitudeFt.toLocaleString("en-IN")} ft)`;
+  return `${trip.name} is ${length} in ${trip.region} (${trip.route}), reaching ${height}. Difficulty: ${trip.difficulty}. Price: ${inr(trip.pricePerPersonINR)} per person.`;
+}
+
+// Gives Google the brand name to show in results instead of the bare domain.
+export function websiteSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": absolute("/#website"),
+    name: site.name,
+    url: absolute("/"),
+    inLanguage: "en-IN",
+    publisher: { "@id": absolute("/#organization") },
+  };
+}
+
+export function breadcrumbSchema(crumbs: { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [{ name: "Home", path: "/" }, ...crumbs].map((crumb, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: crumb.name,
+      item: absolute(crumb.path),
+    })),
+  };
+}
+
+export function tripListSchema(category: TripCategory) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: `${site.name} ${tripCategories[category].plural}`,
+    itemListElement: getTrips(category).map((trip, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: trip.name,
+      url: absolute(tripHref(trip)),
+    })),
+  };
+}
+
+export function tripBreadcrumbSchema(trip: Trip) {
+  const { path, plural } = tripCategories[trip.category];
+  const listName = plural.charAt(0).toUpperCase() + plural.slice(1);
+  return breadcrumbSchema([
+    { name: listName, path },
+    { name: trip.name, path: tripHref(trip) },
+  ]);
+}
+
 export function faqPageSchema(faqs: Faq[]) {
   return {
     "@context": "https://schema.org",
@@ -122,7 +190,7 @@ export function touristTripSchema(trip: Trip) {
     "@context": "https://schema.org",
     "@type": "TouristTrip",
     name: trip.name,
-    description: trip.shortDescription,
+    description: `${tripSummary(trip)} ${trip.shortDescription}`,
     url,
     image: [trip.heroImage.src, ...trip.galleryImages.map((image) => image.src)],
     touristType: { "day-hike": "Hiking", trek: "Trekking", expedition: "Mountaineering" }[trip.category],

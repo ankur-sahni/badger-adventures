@@ -5,11 +5,20 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   // Day hikes used to live under /treks; keep old links and search results working.
   async redirects() {
-    return ["kanyal-dhungri-trail", "lama-dugh-day-hike"].map((slug) => ({
-      source: `/treks/${slug}`,
-      destination: `/day-hikes/${slug}`,
-      permanent: true,
-    }));
+    return [
+      // One canonical host, so search engines don't index www as a duplicate site.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.unscaledhimalaya.com" }],
+        destination: "https://unscaledhimalaya.com/:path*",
+        permanent: true,
+      },
+      ...["kanyal-dhungri-trail", "lama-dugh-day-hike"].map((slug) => ({
+        source: `/treks/${slug}`,
+        destination: `/day-hikes/${slug}`,
+        permanent: true,
+      })),
+    ];
   },
   images: {
     remotePatterns: [

@@ -1,5 +1,6 @@
 import { images } from "@/config/images";
-import { pageMetadata } from "@/lib/seo";
+import { breadcrumbSchema, pageMetadata, travelAgencySchema } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 import { PageHeader } from "@/components/PageHeader";
 import { About } from "@/components/about/About";
 import { Founders } from "@/components/about/Founders";
@@ -15,6 +16,9 @@ export const metadata = pageMetadata({
 export default function AboutPage() {
   return (
     <>
+      {/* The founders and their credentials live on this page, so the organisation entity is repeated here. */}
+      <JsonLd data={travelAgencySchema()} />
+      <JsonLd data={breadcrumbSchema([{ name: "About", path: "/about" }])} />
       <PageHeader
         eyebrow="About us"
         title="The people behind Unscaled Himalaya"
