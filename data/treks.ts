@@ -768,7 +768,7 @@ export const treks: Trip[] = [
     ],
     inclusions: [
       "Camping accommodation throughout the trek.",
-      "All meals during the trek.",
+      "Meals from Day 1 packed lunch to the last day's breakfast.",
       "Experienced trek leader and local mountain guides.",
       "Support staff and camping crew.",
       "Sleeping bags and sleeping mattresses.",
