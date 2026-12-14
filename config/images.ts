@@ -156,6 +156,22 @@ export const tripImages: Record<string, { hero: ImageAsset; gallery: ImageAsset[
       img("photo-1737475697061-4f7b4a6d6222", "A wide, dry river valley between bare mountains in the Pin Valley"),
     ],
   },
+  "kalihani-pass-trek": {
+    hero: img("photo-1766832141958-f11f2010bad3", "A rocky high-altitude valley with cloud hanging over the ridges"),
+    gallery: [
+      img("photo-1740116887029-511f9113a782", "Pink wildflowers beside a trail in an alpine meadow"),
+      img("photo-1642693411679-a9bfa3106e26", "Snow-covered slopes below dark rocky peaks"),
+      img("photo-1740115538564-33165b9d8e6d", "A snow-covered mountain range above a pine forest"),
+    ],
+  },
+  "miyar-valley-trek": {
+    hero: img("photo-1506618689200-beb1d7f86e33", "A glacial stream winding through a rugged mountain valley"),
+    gallery: [
+      img("photo-1662717402764-7b369f075261", "Wildflower meadows on the floor of a green Himalayan valley"),
+      img("photo-1663004083869-dbd4c6d8c6b6", "A clear glacial pool below the grassy slopes of a high valley"),
+      img("photo-1758468204916-136f96fd6dc5", "A sharp granite peak rising above a high valley"),
+    ],
+  },
   "kanamo-peak-expedition": {
     hero: img("photo-1737121470424-472fa7a1d56b", "Chicham Bridge over a deep canyon near Kibber, with Kanamo Peak behind"),
     gallery: [

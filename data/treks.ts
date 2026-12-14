@@ -959,6 +959,250 @@ export const treks: Trip[] = [
     galleryImages: tripImages["pin-parvati-pass-trek"].gallery,
   },
   {
+    slug: "kalihani-pass-trek",
+    name: "Kalihani Pass Trek",
+    category: "trek",
+    featured: true,
+    order: 15,
+    region: "Manali and the Pir Panjal",
+    route: "Manali to Manali",
+    durationDays: 8,
+    maxAltitudeM: 4800,
+    maxAltitudeFt: 15748,
+    difficulty: "Challenging",
+    pricePerPersonINR: 16000,
+    shortDescription: "A demanding high crossing above Manali, through forest and meadows to a 4,800 m pass and back via Rani Sui.",
+    overview: [
+      "Kalihani Pass is a high mountain crossing in the Pir Panjal, on the old route between the Kullu Valley and the remote Bara Bhangal region. From Sangchar village near Manali the trail leaves the villages behind for quiet forest, grazing grounds and open alpine country, camping at Jammu Paani, Pani Dhar and Riyali Thatch.",
+      "The climb to the pass at 4,800 m is long and demanding, over rock, loose stones and often snow. Beyond it the route drops to Saghor and loops back through Rani Sui lake and the Lama Dugh meadow to Manali, a complete mountain journey away from the crowded trails.",
+    ],
+    bestSeason:
+      "June to October, depending on snow. June and July have snow near the pass; August and September are green but the lower trail can be wet; October is cold and clear, and fresh snow can close the pass.",
+    fitnessLevel:
+      "Difficult. You should be comfortable walking 6 to 8 hours on consecutive days with steep climbs and descents on uneven ground, and the pass day is 8 to 10 hours up to 4,800 m. Previous multi-day trekking experience is recommended.",
+    howToReach: `The trek starts and ends in Manali, and the drive to Sangchar village, where the walking begins, is included. ${reachManali}`,
+    itinerary: [
+      {
+        day: 1,
+        title: "Arrive in Manali",
+        facts: ["2,050 m (6,730 ft)", "Hotel stay"],
+        description:
+          "Arrive in Manali and check into the hotel. Keep the day easy after your journey, perhaps with a walk around Old Manali. In the evening the trek leader briefs you on the route and checks your gear.",
+      },
+      {
+        day: 2,
+        title: "Manali to Sangchar, trek to Jammu Paani",
+        facts: ["To 3,000 m (9,843 ft)", "Drive about 30 km", "Trek about 3 km, 3 to 4 hrs"],
+        description:
+          "After breakfast we drive to Sangchar village, where the walking begins. The trail climbs gradually through forested slopes and small clearings, leaving the village behind for quieter mountain country. Overnight in tents at Jammu Paani.",
+      },
+      {
+        day: 3,
+        title: "Jammu Paani to Pani Dhar",
+        facts: ["Trek about 5 km, 5 to 6 hrs"],
+        description:
+          "A climbing trail through forest and open clearings, with stretches of uneven path. As the trees thin out, wider views of the surrounding ridges open up. We reach camp at Pani Dhar by afternoon and rest.",
+      },
+      {
+        day: 4,
+        title: "Pani Dhar to Riyali Thatch",
+        facts: ["To 3,647 m (11,965 ft)", "Trek about 4 km, 3 to 4 hrs"],
+        description:
+          "A short but steady climb over rocky patches and small streams into wide high-altitude grassland. We camp at Riyali Thatch and rest well so the body can adjust before the pass.",
+      },
+      {
+        day: 5,
+        title: "Cross Kalihani Pass (4,800 m) to Saghor",
+        facts: ["Pass at 4,800 m (15,748 ft), camp at 4,000 m (13,123 ft)", "Trek about 6 km, 8 to 10 hrs"],
+        description:
+          "The main day of the trek. We start early and climb over rocky ground, loose stones and, depending on the season, snow to Kalihani Pass, with wide views of the surrounding ranges. After a break at the top we descend carefully to camp at Saghor.",
+      },
+      {
+        day: 6,
+        title: "Saghor to Rani Sui",
+        facts: ["Trek about 8 km, 7 to 8 hrs"],
+        description:
+          "Descending and rolling trails take us from rocky slopes back into greener country with streams and open patches. We camp beside Rani Sui, a quiet alpine lake, for a peaceful evening after the crossing.",
+      },
+      {
+        day: 7,
+        title: "Rani Sui to Lama Dugh",
+        facts: ["To 3,170 m (10,400 ft)", "Trek about 6 km, 6 to 7 hrs"],
+        description:
+          "A mix of climbs and descents along high slopes with views over the valleys. By afternoon we reach Lama Dugh, a wide meadow looking over the Beas Valley, for the last night in the mountains.",
+      },
+      {
+        day: 8,
+        title: "Lama Dugh to Manali",
+        facts: ["To 2,050 m (6,730 ft)", "Trek about 7 km, 4 to 5 hrs"],
+        description:
+          "After breakfast we descend through pine and deodar forest as the Manali valley comes back into view. The trek ends in Manali.",
+      },
+    ],
+    inclusions: [
+      "1 night in a hotel or guesthouse in Manali on Day 1, on a sharing basis.",
+      "Camping accommodation on trek days, on a twin or triple sharing basis.",
+      "Meals from Day 1 dinner to Day 8 breakfast.",
+      "Experienced trek leader, local guides and support staff.",
+      "Transport from Manali to Sangchar village, where the trek starts.",
+      "Tents, sleeping bags, sleeping mats and dining arrangements.",
+      "Kitchen and cooking staff.",
+      "First-aid kit and basic medical support.",
+      "Permits and forest fees, where applicable.",
+      "Porter or mule support for common camping equipment.",
+    ],
+    exclusions: [
+      "Travel to Manali from your home city and back.",
+      "Meals on the journey to and from Manali.",
+      "Personal trekking gear such as shoes, backpack, trekking poles, jackets and a headlamp.",
+      "Personal porter or mule for your own luggage.",
+      "Extra hotel nights in Manali beyond the itinerary.",
+      "Emergency evacuation, helicopter rescue and medical expenses.",
+      "Costs caused by bad weather, roadblocks, natural calamities or other unforeseen events.",
+      "Personal expenses such as snacks, drinks, laundry and shopping.",
+      "Anything not listed under inclusions.",
+    ],
+    notes: [
+      "Weather near the pass can change quickly. The trek leader may delay the crossing or turn back if conditions are unsafe.",
+    ],
+    faqs: [
+      {
+        q: "How difficult is the Kalihani Pass trek?",
+        a: "It is graded difficult because of the altitude, long walking days, steep climbs and rough ground near the pass. Good fitness and previous multi-day trekking experience are recommended.",
+      },
+      {
+        q: "Is it suitable for beginners?",
+        a: "It is not a good first Himalayan trek. If you have good endurance and have done multi-day hikes before, you can take it on after proper preparation.",
+      },
+      {
+        q: "Will there be snow?",
+        a: "Usually, around the upper sections and the pass, especially early in the season. How much depends on recent weather.",
+      },
+      {
+        q: "Is there mobile network on the trek?",
+        a: "Coverage is unreliable once you leave Manali, so expect to be out of contact for most of the trek.",
+      },
+    ],
+    heroImage: tripImages["kalihani-pass-trek"].hero,
+    galleryImages: tripImages["kalihani-pass-trek"].gallery,
+  },
+  {
+    slug: "miyar-valley-trek",
+    name: "Miyar Valley Trek",
+    category: "trek",
+    featured: true,
+    order: 16,
+    region: "Miyar Valley, Lahaul",
+    route: "Manali to Manali",
+    durationDays: 7,
+    maxAltitudeM: 4024,
+    maxAltitudeFt: 13202,
+    difficulty: "Moderate",
+    pricePerPersonINR: 18000,
+    shortDescription: "A quiet walk up a remote Lahaul valley of glacial streams, meadows and huge granite walls.",
+    overview: [
+      "Miyar Valley is a remote corner of Lahaul, far from the busy tourist trails, known for wide open landscapes, glacial streams, traditional villages and massive rock formations. We drive from Manali through the Atal Tunnel to Khanjer, the starting point of the trek.",
+      "From Khanjer the trail moves up the valley through Yolling and Zardong to Palpu and the upper reaches around Kesar Yon Choo at about 4,024 m, then follows the valley back down. Over about 60 km you pass village fields, green grazing grounds, rocky corridors and glacial country.",
+    ],
+    bestSeason:
+      "June to September. June has snow patches and cold nights; July and August bring green meadows and wildflowers, with some risk of monsoon disruption; September is clear and cool.",
+    fitnessLevel:
+      "Moderate. Walking days are 4 to 9 hours, the longest about 17 km, over rocky ground and stream crossings. You should be able to walk most of a day at a steady pace.",
+    howToReach: `The trek starts and ends in Manali. The shared drive to Khanjer in the Miyar Valley, about 140 km through the Atal Tunnel and Udaipur, is included both ways. ${reachManali}`,
+    itinerary: [
+      {
+        day: 1,
+        title: "Manali to Khanjer",
+        facts: ["3,525 m (11,565 ft)", "Drive about 140 km, 5 to 6 hrs"],
+        description:
+          "After breakfast we drive through the Atal Tunnel into Lahaul and on via Udaipur up the Miyar Valley. Green slopes give way to the dry, rugged country of Lahaul. At Khanjer we settle in, and in the evening the trek leader goes through the route.",
+      },
+      {
+        day: 2,
+        title: "Acclimatisation day at Khanjer",
+        facts: ["3,525 m (11,565 ft)", "Rest and an optional short walk"],
+        description:
+          "A day to get used to the altitude before trekking. Explore the village at an easy pace, with its traditional homes and fields below the mountains. If everyone feels well we take a short acclimatisation walk; the rest of the day is for resting and sorting gear.",
+      },
+      {
+        day: 3,
+        title: "Khanjer to Yolling",
+        facts: ["3,525 m to 3,763 m (12,346 ft)", "Trek about 9 km, 4 to 5 hrs"],
+        description:
+          "The trail leaves the village fields for the open valley, over uneven paths and grassland with gentle climbs. The valley widens as we go, with views of the surrounding ridges. Camp at Yolling.",
+      },
+      {
+        day: 4,
+        title: "Yolling to Zardong",
+        facts: ["3,763 m to 3,861 m (12,667 ft)", "Trek about 12 km, 5 to 7 hrs"],
+        description:
+          "A longer day through open ground, boulder patches and areas beside the river channels. As we near Zardong, huge rock formations and steep mountain faces close in around the camp.",
+      },
+      {
+        day: 5,
+        title: "Zardong to Palpu via Kesar Yon Choo",
+        facts: ["Up to 4,024 m (13,202 ft)", "Trek about 12 km, 6 to 8 hrs"],
+        description:
+          "Into the upper Miyar Valley over rocky ground and glacial channels, with granite walls and snow slopes in view. We spend time around Kesar Yon Choo, the highest point of the trek, before continuing to camp at Palpu.",
+      },
+      {
+        day: 6,
+        title: "Palpu to Yolling via Zardong",
+        facts: ["Down to 3,763 m (12,346 ft)", "Trek about 17 km, 7 to 9 hrs"],
+        description:
+          "An early start for the longest day of the trek, retracing the valley past the Gompa area and Zardong to Yolling. Walking the other way shows the valley from a new angle. We take it steadily across rocky sections and streams.",
+      },
+      {
+        day: 7,
+        title: "Yolling to Khanjer, drive to Manali",
+        facts: ["Trek about 10 km, 4 to 5 hrs", "Drive about 140 km, 5 to 6 hrs"],
+        description:
+          "The last walk follows the valley back through grassland and stream crossings to Khanjer, where our vehicle meets us for the drive back via Udaipur and the Atal Tunnel. We reach Manali by evening, depending on road and weather conditions.",
+      },
+    ],
+    inclusions: [
+      "2 nights at Khanjer in a homestay or camp, as per the package.",
+      "Camping at Yolling, Zardong and Palpu.",
+      "Meals from Day 1 dinner to Day 7 breakfast, plus a packed lunch for the walk out on Day 7.",
+      "Experienced trek leader, local mountain guide and support staff.",
+      "Shared transport from Manali to Khanjer and back.",
+      "Tents, sleeping bags, sleeping mats and dining arrangements on camping nights.",
+      "Kitchen equipment and cooking staff.",
+      "Transport of camping gear and common equipment.",
+      "Permits and forest fees, where applicable.",
+      "Basic first-aid support.",
+      "Arrangements for planned river crossings.",
+    ],
+    exclusions: [
+      "Travel to Manali from your home city and back.",
+      "Hotel stays in Manali before or after the trek.",
+      "Meals on the drive between Manali and Khanjer.",
+      "Personal trekking gear such as shoes, backpack, jackets and trekking poles.",
+      "Personal porter or mule for your own luggage.",
+      "Travel or medical insurance.",
+      "Emergency evacuation, helicopter rescue and medical expenses.",
+      "Costs caused by road closures, extreme weather or other unforeseen events.",
+      "Personal expenses such as snacks, drinks, laundry and shopping.",
+      "Anything not listed under inclusions.",
+    ],
+    faqs: [
+      {
+        q: "How hard is the Miyar Valley trek?",
+        a: "It is graded moderate. The altitude stays between about 3,500 m and 4,000 m, but some days are long, up to 17 km, over rocky ground and stream crossings.",
+      },
+      {
+        q: "Where does the trek start and end?",
+        a: "It starts and ends in Manali. The drive to Khanjer in the Miyar Valley, through the Atal Tunnel and Udaipur, takes 5 to 6 hours each way and is included.",
+      },
+      {
+        q: "Why is there a rest day at Khanjer?",
+        a: "Khanjer is already at 3,525 m, so a day there lets your body adjust before walking higher up the valley.",
+      },
+    ],
+    heroImage: tripImages["miyar-valley-trek"].hero,
+    galleryImages: tripImages["miyar-valley-trek"].gallery,
+  },
+  {
     slug: "khanpari-tibba-trek",
     name: "Khanpari Tibba Trek",
     category: "trek",
