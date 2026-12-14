@@ -14,8 +14,8 @@ export const site = {
   // wa.me format: country code + number, digits only. Assumed to be the same as the bookings line.
   whatsappNumber: "919816413089",
   instagram: {
-    handle: "@badger_adventures_",
-    url: "https://www.instagram.com/badger_adventures_/",
+    handle: "@unscaled_himalaya",
+    url: "https://www.instagram.com/unscaled_himalaya/",
   },
   // PLACEHOLDER: confirm this mailbox exists on the new domain.
   email: "hello@unscaledhimalaya.com",

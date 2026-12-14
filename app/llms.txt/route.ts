@@ -31,6 +31,7 @@ export function GET() {
     "",
     `- Phone and WhatsApp: ${site.phones[0].display}`,
     `- Enquiry form: ${url("/#contact")}`,
+    `- Instagram: ${site.instagram.handle} (${site.instagram.url})`,
     `- About the company and founders: ${url("/about")}`,
     "",
     tripSection("day-hike"),
