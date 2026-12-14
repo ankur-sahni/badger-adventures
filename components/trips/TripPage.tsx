@@ -24,6 +24,7 @@ import { tripWhatsAppMessage } from "@/lib/whatsapp";
 import { EnquiryTrustLine } from "@/components/EnquiryTrustLine";
 import { CancellationPolicy } from "./CancellationPolicy";
 import { PriceTag } from "./PriceTag";
+import { TripBanner } from "./TripBanner";
 
 export function TripPage({ trip }: { trip: Trip }) {
   const altitude = `${formatFeet(trip.maxAltitudeFt)} (${formatMetres(trip.maxAltitudeM)})`;
@@ -178,6 +179,11 @@ export function TripPage({ trip }: { trip: Trip }) {
             <Reveal delay={80} className="lg:w-1/2">
               <CancellationPolicy />
             </Reveal>
+            {!trip.notes && (
+              <Reveal delay={160} className="lg:w-1/2 lg:self-center">
+                <TripBanner message={tripWhatsAppMessage(trip.name)} />
+              </Reveal>
+            )}
           </div>
         </div>
       </section>
